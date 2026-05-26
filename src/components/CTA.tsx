@@ -112,7 +112,7 @@ export function CTA() {
         )}
 
         <p className="cta__fine mono">
-          SynecT · Orion Fleet Control · Chile · 2026
+          SynecT · Orion Fleet Control · Argentina · 2026
         </p>
       </motion.div>
     </section>

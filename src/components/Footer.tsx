@@ -28,7 +28,7 @@ export function Footer() {
       </nav>
 
       <p className="footer__legal mono">
-        © 2026 SynecT · Chile · Todos los derechos reservados
+        © 2026 SynecT · Argentina · Todos los derechos reservados
       </p>
     </footer>
   );
